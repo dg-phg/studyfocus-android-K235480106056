@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top timer crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,24h16v5h-16z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,29h6v5h-6z" />
+    <!-- Outer timer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M54,34 A24,24 0 1,1 53.99,34 Z" />
+    <!-- Checkmark / focus hand inside -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,58 L51,66 L66,49" />
+</vector>
